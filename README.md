@@ -2,7 +2,7 @@
 
 **Should every product URL with a query string point to the same canonical?** This Agent Skill compares what visitors get at each address, checks the site's declarations and separates them from the URL Google or Yandex selected.
 
-[Instructions](SKILL.md) · [Examples](examples/english.md)
+[Instructions](SKILL.md) · [Examples](examples/english.md) · [Browse all SEO skills for Google and Yandex](https://github.com/bogzak/seo-skills)
 
 ## One mug, two sizes and a campaign link
 

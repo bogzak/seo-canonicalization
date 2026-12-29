@@ -57,3 +57,11 @@ On 27 December both pages allowed Googlebot and returned 200 with no indexing re
 > The response at `https://shop.example/books/guide` declares `item` as canonical in an HTTP Link and the HTML head. The first HTML base href is `/library/`. Is the target repeated?
 
 **One conflict.** The header points to `/books/item`. The HTML link resolves to `/library/item`. Compare both destinations and the intended book before keeping one absolute declaration. Verify the raw response and rendered head again.
+
+## Two declarations became one stored target
+
+> The conflict disappeared from the second crawl. Did the template change?
+
+A header points to `/item?ref=A`. The HTML head points to `/item?ref=B`. Both declarations are applicable and the original response is identical in the two captures. The second crawl drops `ref` and records both targets as `/item`.
+
+**The conflict remains in the response.** Only the crawl setting changed. Compare the selected products on the original destinations before choosing a preferred URL. If only the second export survived, the number of distinct original targets would be unknown.

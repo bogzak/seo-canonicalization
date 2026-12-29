@@ -22,3 +22,9 @@ For [Yandex Clean-param](https://yandex.ru/support/webmaster/ru/robot-workings/c
 ## When the engine selects another URL
 
 Keep two columns for the current site and the dated engine report. Example — “Google chose a different URL. Should we change the canonical?” If the inspected copy pointed to itself on 8 June and now points to the intended original, first check whether Google fetched the corrected version. Verify both documents, response headers, initial and rendered HTML, redirects, internal links, sitemap and alternate URLs. Investigate inconsistent signals, stale data and unexpectedly similar main content before changing another template. Use [Google's troubleshooting guidance](https://developers.google.com/search/docs/crawling-indexing/canonicalization-troubleshooting) where relevant.
+
+## A successful lookup returned the wrong product
+
+A store uses the first value of a form parameter named `item id`. On this store `/p?item+id=A&item%20id=B` selects A. A crawl that stripped the first key recorded `/p?item%20id=B` and received B. A successful lookup of the original string in that crawl returned the stored address for B. It supplies no response for A.
+
+Keep the exact string, ordered name and value pairs, actual request and selected product together for each source. Check which occurrence the application uses. Compare against an authorized capture with the original query intact. If the chosen product changes, preserve both routes until the owner resolves the intended behavior. Counts of successful URLs, conflicts and distinct products can all stay the same.

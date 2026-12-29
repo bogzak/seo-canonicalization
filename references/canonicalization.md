@@ -12,11 +12,14 @@ Check identical literals in different contexts. At `https://shop.example/books/g
 |---|---|
 | No inspected response, incomplete parse or no raw fields | Unknown. A blank summary alone cannot distinguish absence from conflict. |
 | No valid declaration in the inspected sources | Report scope. A unique page can be valid without an explicit declaration. Check the template requirement before raising an issue. |
-| Several occurrences, one resolved destination | Repeated signal. Verify the destination. A single maintained producer is a simplification option. Repetition alone does not require a fix. |
+| Several applicable occurrences, one verified destination before crawler normalization | Repeated signal. Verify the destination. A single maintained producer is a simplification option. Repetition alone does not require a fix. |
+| One stored target after a crawler transformation | Check the original references and their base URLs. Without them the number of distinct declared destinations is unknown. |
 | Multiple distinct destinations | Conflict. Show each source and target. Check the intended equivalent before choosing one. Keep this branch ambiguous even if destinations later converge. |
 | A representative points to itself | A normal terminal declaration. It cannot confirm engine selection. |
 
 [Google's canonical guidance](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls?hl=en) recommends choosing one declaration method. Use one consistent absolute target across the page, internal links and sitemap where appropriate. A sitemap is a weaker signal. Do not prescribe `robots.txt` or `noindex` to select a preferred copy. If the owner wants exclusion, establish that goal separately.
+
+A conflict in the extracted links can also depend on an attribute the crawler did not retain. Inspect each original `rel`, `media`, `hreflang`, `type` and `lang` before applying the engine's rules. Keep inapplicable annotations separate from declarations that disagree.
 
 ## Follow directed links
 

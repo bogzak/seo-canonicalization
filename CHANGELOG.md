@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.0-rc.4
+
+- Check raw HTML and HTTP declarations before calling two normalized targets a repeat. Trace a product change hidden by parameter stripping.
+- Show the number of parameter filters, Page availability and response completeness in the shared OpenLinx queries.
+- Explain how to replace a manual installation without retaining files from older versions.
+
 ## 1.0.0-rc.3
 
 - Ship the instructions, examples and agent prompts in English. Use the repository or a versioned download to install the skill.

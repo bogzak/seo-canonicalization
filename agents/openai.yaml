@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO Canonicalization"
+  short_description: "Compare duplicate pages and choose a canonical URL"
+  default_prompt: "Use $seo-canonicalization to review duplicate groups and decide where to change the canonical URL and where to keep separate pages."

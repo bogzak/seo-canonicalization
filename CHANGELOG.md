@@ -1,0 +1,23 @@
+# Changelog
+
+## 1.0.0-rc.3
+
+- Ship the instructions, examples and agent prompts in English. Use the repository or a versioned download to install the skill.
+
+## 1.0.0-rc.2
+
+### Changed
+
+- Resolve relative canonicals separately for the HTML document base and HTTP response URI. Include a conflicting pair with identical text.
+- Choose search engines from the requested market and page language independently of the conversation language.
+
+## 1.0.0-rc.1
+
+Release candidate prepared on 27 December 2026.
+
+### Added
+
+- Compare the content, selected options and visitor actions at candidate URLs before recommending a representative.
+- Check HTML and HTTP canonicals, distinguish repeated targets from conflicts and follow chains, cycles and redirects.
+- Plan changes by template and retest direct links, exceptions and dated search reports for Google and Yandex.
+- Work through the examples or inspect a saved OpenLinx schema 1 crawl with optional read-only queries.

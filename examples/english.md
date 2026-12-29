@@ -65,3 +65,13 @@ On 27 December both pages allowed Googlebot and returned 200 with no indexing re
 A header points to `/item?ref=A`. The HTML head points to `/item?ref=B`. Both declarations are applicable and the original response is identical in the two captures. The second crawl drops `ref` and records both targets as `/item`.
 
 **The conflict remains in the response.** Only the crawl setting changed. Compare the selected products on the original destinations before choosing a preferred URL. If only the second export survived, the number of distinct original targets would be unknown.
+
+## Did one pair of duplicates disappear?
+
+> The new report dropped a pair. Can we consolidate the two outlet pages now?
+
+On 27 December a full OpenLinx 0.1.0rc1 Crawl grouped `/outlet/east` with `/outlet/west`. Both said “View stock” and linked to both warehouses in the menu. The main buttons opened different stock lists. On 28 December another completed Crawl recorded the same East page. It fetched West with status 206. The saved duplicate report listed neither URL.
+
+**The change is unresolved.** Even if the request names only East, West is part of the original pair. The second response does not establish the full West page. Check the request and response range and obtain a complete representation before comparing the text and members again.
+
+**Keep both paths while checking.** Follow each main button and verify the warehouse and available item IDs. If both stock lists still serve different tasks, preserve them. If a later comparable Crawl measures both as indexable singletons, count one lost pair across two URLs. That result alone cannot justify a shared canonical.

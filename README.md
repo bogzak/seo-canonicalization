@@ -26,6 +26,10 @@ The postcard changes only campaign attribution. The large size has its own stock
 
 **Acceptance test.** Open all three links directly and repeat the cart test. Expect M300, M300 and M600 in that order. Check that the postcard still records `src=card` and that the size selector opens the large mug. Verify one canonical per page in the initial and rendered head, with no competing HTTP header. Check each engine's reported choice separately after a fresh crawl, where available.
 
+## The count stayed the same. Did the duplicates change?
+
+Use the [OpenLinx query and worked example](references/canonicalization-cases.md) for two saved Crawls. Four affected pages can keep the same total while all four change partners. Before choosing one representative, check what each primary button actually opens.
+
 ## Try it in a chat or from a folder
 
 - **Chat.** Attach the single Markdown edition, `seo-canonicalization.md`, or paste the instructions and relevant references. Copy the question and observations above through the sentence about the sitemap. Ask for the three canonical targets and a cart test.

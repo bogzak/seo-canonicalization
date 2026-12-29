@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.0-rc.5
+
+- Compare saved OpenLinx duplicate groups by their full URLs. Check the recorded Rule, text hashes and group sizes before interpreting a change.
+- Show how a missing peer can hide an unresolved pair and how a shared menu can hide different product actions.
+
 ## 1.0.0-rc.4
 
 - Check raw HTML and HTTP declarations before calling two normalized targets a repeat. Trace a product change hidden by parameter stripping.
